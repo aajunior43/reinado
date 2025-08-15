@@ -1,0 +1,33 @@
+{
+  "name": "reinado",
+  "version": "1.0.0",
+  "description": "REINADO - Um jogo de decisões medievais com IA generativa, semelhante ao Reigns",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "build": "echo 'Build completed - static files ready'",
+    "start": "python -m http.server 8000"
+  },
+  "keywords": [
+    "game",
+    "medieval",
+    "decisions",
+    "ai",
+    "gemini",
+    "reigns",
+    "kingdom",
+    "strategy"
+  ],
+  "author": "WinSparrow",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/winsparrow/reino-das-decisoes.git"
+  },
+  "homepage": "https://reino-das-decisoes.vercel.app",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
